@@ -1,4 +1,6 @@
 `python3` `shapely.geometry import Polygon, Point, LinearRing` 
+
+[shapely](https://shapely.readthedocs.io/en/latest/manual.html)
 from geopy import distance
 import paho.mqtt.client as mqtt
 #import socket, time, netifaces,random
