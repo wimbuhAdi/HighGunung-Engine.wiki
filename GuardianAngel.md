@@ -8,6 +8,7 @@ Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang d
 # Index
 - [**Instalasi library**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#instalasi-libarary)
 - [**Yang Dilakukan Program**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#yang-dilakukan-program)
+- GuardianA in Action
 
 # Instalasi Libarary
 library-library ini diuji pada **python 3**
@@ -43,3 +44,6 @@ Bagian program ini juga mengkalkulasi jarak pendaki relatif terhadap sisi luar t
 Pada bagian ini diguanakan fungsion untuk mengenerate url navikasi ke lokasi pendaki, serta pembentukan distress-message yang akan di _broadcast_ ke daftar kontak penting oleh `WhatsappServer` via `MQTT`
 
 ![Distrss-message](https://github.com/wimbuhAdi/HighGunung-Engine/blob/master/images/Distrss-message.jpg)
+
+# GuardianAngel in Action
+[![Alt text](https://img.youtube.com/vi/ANxBeZDQfOo/0.jpg)](https://www.youtube.com/watch?v=ANxBeZDQfOo)
