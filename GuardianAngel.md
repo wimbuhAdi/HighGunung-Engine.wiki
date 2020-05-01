@@ -1,4 +1,4 @@
-Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang didapatkan dari `thethingsnetwork` dengan membandingkan posisi terhadap zona aman yang di definisikan sebagai kumpulan koordinat yang membentuk polygon. Module kemudian me-return allert dengan memeriksa geo-location, bila posisi terdeteksi diluar zona aman ayang telah didefinisikan maka module ini yang terhubung dengan module `WhatsappServer` via `MQTT` membroadcast distress-message ke semua petugas
+Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang didapatkan dari `thethingsnetwork` dengan membandingkan posisi terhadap zona aman yang di definisikan sebagai kumpulan koordinat yang membentuk polygon. Module kemudian me-return allert dengan memeriksa geo-location, bila posisi terdeteksi diluar zona aman ayang telah didefinisikan maka module ini yang terhubung dengan module `WhatsappServer` via `MQTT` membroadcast _distress-message_ ke semua petugas
 
 ### Bahasa Pemrogaman dan Dependensi 
 `python3` 
