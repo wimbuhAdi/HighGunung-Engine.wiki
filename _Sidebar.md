@@ -1,1 +1,4 @@
-aaaaaaaaaaaa
+- GuardianAngel
+- WhatsappServer
+- Node-Red
+- Protokol MQTT
