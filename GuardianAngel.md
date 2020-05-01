@@ -5,6 +5,24 @@ Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang d
 [`shapely`](https://shapely.readthedocs.io/en/latest/manual.html) [`geopy`](https://geopy.readthedocs.io/en/stable/) 
 [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
 
+# Index
+- [**Instalasi library**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#instalasi-libarary)
+- [**Yang Dilakukan Program**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#yang-dilakukan-program)
+
+# Instalasi Libarary
+library-library ini diuji pada **python 3**
+### Shapely
+```
+pip install Shapely
+```
+### GeoPY
+```
+pip install geopy
+```
+### Mosquitto-MQTT
+```
+pip install paho-mqtt
+```
 # Yang Dilakukan Program
 Ingest data point dari module GuardainAngel bersumber dari `SDK thethingsnetwork` pada program `Node-Red` yang dikirimkan via protokol `MQTT`. menggunakan data ini module guardian angel mengkalkulasikan posisi pendaki relatif terhadap safeHeaven. Bila terdeteksi pendaki berada di luar zona aman maka GuardianAngel mengirimkan _Distress-Message_ ke `WhatsappServer`
 
