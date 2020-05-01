@@ -1,2 +1,1 @@
-==============================skajdkahjdka
-sakjkajdksla
+[Teknologi Rekayasa Internet UGM Yogyakarta 2020](http://sv.ugm.ac.id/en/study-program/ipa-study-program/d4-network-technology/)
