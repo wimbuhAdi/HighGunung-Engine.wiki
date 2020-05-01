@@ -1,11 +1,6 @@
-`python3` `shapely.geometry import Polygon, Point, LinearRing` 
+`python3` [`shapely`](https://shapely.readthedocs.io/en/latest/manual.html) [`geopy`](https://geopy.readthedocs.io/en/stable/)
+[`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
 
-[shapely](https://shapely.readthedocs.io/en/latest/manual.html)
-from geopy import distance
-import paho.mqtt.client as mqtt
-#import socket, time, netifaces,random
-import time, json, string, time
-import paho.mqtt.publish as publish
 
 ## Guardian Angel
 me-return allert dengan memeriksa node's geo-location according to seted geolocation parameter berbentuk polygon. Terhubung dengan `WhatsappServer` via socket communication untuk membroadcast distress-message ke semua petugas
