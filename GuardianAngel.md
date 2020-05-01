@@ -1,6 +1,6 @@
 Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang didapatkan dari `thethingsnetwork` dengan membandingkan posisi terhadap zona aman yang di definisikan sebagai kumpulan koordinat yang membentuk polygon. Module kemudian me-return allert dengan memeriksa geo-location, bila posisi terdeteksi diluar zona aman ayang telah didefinisikan maka module ini yang terhubung dengan module `WhatsappServer` via `MQTT` membroadcast _distress-message_ ke semua petugas
 
-#### Bahasa Pemrogaman dan Dependensi 
+### Bahasa Pemrogaman dan Dependensi 
 `python3` 
 [`shapely`](https://shapely.readthedocs.io/en/latest/manual.html) [`geopy`](https://geopy.readthedocs.io/en/stable/) 
 [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
@@ -10,13 +10,13 @@ Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang d
 2. [**Yang Dilakukan Program**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#yang-dilakukan-program)
 3. [**Angel in Action**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#guardianangel-in-action)
 
-# Instalasi Libarary
+# Libarary yang Digunakan
 library-library ini diuji pada **python 3**
-* **Shapely**
+* **Shapely** : pendeteksian keberadaan pendaki relatif ke polygon
   - `pip install Shapely`
-* **GeoPY**
+* **GeoPY** : kalkulasi jarak pendaki ke [`Safe Heaven`](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel#safeheaven)
   - `pip install geopy`
-* **Mosquitto-MQTT**
+* **Mosquitto-MQTT** : komunikasi antar module
   - `pip install paho-mqtt`
 
 # Yang Dilakukan Program
