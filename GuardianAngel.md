@@ -20,7 +20,8 @@ Bagian program ini juga mengkalkulasi jarak pendaki relatif terhadap sisi luar t
 ![Cli SaveHeaven](https://github.com/wimbuhAdi/HighGunung-Engine/blob/master/images/cli%20SafeHeaven.jpg)
 
 ## Pembuatan Distrss-Message
-Library yang digunakan : [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
+**Library yang digunakan :** [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
+
 Pada bagian ini diguanakan fungsion untuk mengenerate url navikasi ke lokasi pendaki, serta pembentukan distress-message yang akan di _broadcast_ ke daftar kontak penting oleh `WhatsappServer` via `MQTT`
 
 ![Distrss-message](https://github.com/wimbuhAdi/HighGunung-Engine/blob/master/images/Distrss-message.jpg)
