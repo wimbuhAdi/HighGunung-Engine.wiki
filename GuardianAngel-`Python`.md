@@ -1,7 +1,7 @@
-# Tentang
+## Tentang
 me-return allert dengan memeriksa node's geo-location according to seted geolocation parameter berbentuk polygon. Terhubung dengan `WhatsappServer` via socket communication untuk membroadcast distress-message ke semua petugas
 
-## Bahasa Pemrogaman
+### Bahasa Pemrogaman
 `python3` 
 
 ## Dependensi 
