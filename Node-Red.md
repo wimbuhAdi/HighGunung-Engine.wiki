@@ -1,8 +1,8 @@
-Node-Red dipilih karena program ini memiliki dukungan [`SDK`](https://www.npmjs.com/package/node-red-contrib-ttn) resmi dari [**TheThingsNetwork**](https://www.thethingsnetwork.org/docs/applications/nodered/). Dengan begitu peneliti tidak perlu dihadapkan dengan proses manual menarik data dari TTN karena semua proses tersebut sudah ditangani oleh [`SDK`](https://www.npmjs.com/package/node-red-contrib-ttn). Tidak seperti programing framework lainnya, Node-Red menggunakan flow diagram dalam penyusunan proses yang dijalankan, dengan bahasa pemrograman javascript. Setiap kali Node-Lora mengirimkan telemetri ke TTN, maka Node-Red melalui `SDK`-nya menerima data secara realtime dan dikirimkan ke GuardianAngel via [`Node MQTT`](https://flows.nodered.org/node/node-red-contrib-mqtt-broker) yang terinstal secara default di Node-Red
+Node-RED adalah server berbasis GUI dan JavaScript untuk menghubungkan hardware, API, dan layanan online. Node-Red dipilih karena program ini memiliki dukungan [`SDK`](https://www.npmjs.com/package/node-red-contrib-ttn) resmi dari [**TheThingsNetwork**](https://www.thethingsnetwork.org/docs/applications/nodered/). Dengan begitu peneliti tidak perlu dihadapkan dengan proses manual menarik data dari TTN karena semua proses tersebut sudah ditangani oleh [`SDK`](https://www.npmjs.com/package/node-red-contrib-ttn). Tidak seperti programing framework lainnya, Node-Red menggunakan flow diagram dalam penyusunan proses yang dijalankan, dengan bahasa pemrograman javascript. Setiap kali Node-Lora mengirimkan telemetri ke TTN, maka Node-Red melalui `SDK`-nya menerima data secara realtime dan dikirimkan ke GuardianAngel via [`Node MQTT`](https://flows.nodered.org/node/node-red-contrib-mqtt-broker) yang terinstal secara default di Node-Red
 
 ### Bahasa Pemrogaman dan Dependensi 
 `JavaScript` 
-[`Node MQTT`](https://flows.nodered.org/node/node-red-contrib-mqtt-broker)
+[`Node MQTT`](https://cookbook.nodered.org/mqtt/)
 [`WorldMap`](https://flows.nodered.org/node/node-red-contrib-web-worldmap)
 [`Dashboard`](https://flows.nodered.org/node/node-red-dashboard)
 
