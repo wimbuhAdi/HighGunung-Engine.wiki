@@ -6,7 +6,7 @@ Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang d
 [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
 
 # Index
-- [**Instalasi library**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#instalasi-libarary)
+- [**Instalasi library**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel#instalasi-libarary)
 - [**Yang Dilakukan Program**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#yang-dilakukan-program)
 - [**GuardianA in Action**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#guardianangel-in-action)
 
