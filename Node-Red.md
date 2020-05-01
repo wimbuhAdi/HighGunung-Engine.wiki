@@ -5,6 +5,9 @@ Node-RED adalah server berbasis GUI dan JavaScript untuk menghubungkan hardware,
 [`Node MQTT`](https://cookbook.nodered.org/mqtt/)
 [`WorldMap`](https://flows.nodered.org/node/node-red-contrib-web-worldmap)
 [`Dashboard`](https://flows.nodered.org/node/node-red-dashboard)
+[`TTN Nodes`](https://www.npmjs.com/package/node-red-contrib-ttn)
+
+> Klik pada link untuk informasi instalasi dependensi
 
 ## FLow
 ![Flow](https://github.com/wimbuhAdi/HighGunung-Engine/blob/master/images/working%20Node-red%20Flow.jpg)
