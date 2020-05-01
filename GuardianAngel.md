@@ -5,10 +5,10 @@ Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang d
 [`shapely`](https://shapely.readthedocs.io/en/latest/manual.html) [`geopy`](https://geopy.readthedocs.io/en/stable/) 
 [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
 
-# Index
-- [**Instalasi library**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel#instalasi-libarary)
-- [**Yang Dilakukan Program**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#yang-dilakukan-program)
-- [**GuardianA in Action**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#guardianangel-in-action)
+# Contents
+1. [**Instalasi library**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel#instalasi-libarary)
+2. [**Yang Dilakukan Program**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#yang-dilakukan-program)
+3. [**Angel in Action**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#guardianangel-in-action)
 
 # Instalasi Libarary
 library-library ini diuji pada **python 3**
