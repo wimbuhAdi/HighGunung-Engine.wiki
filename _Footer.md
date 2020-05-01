@@ -1,1 +1,1 @@
-Proyek Mandiri Lintas Disiplin 2020 | [D4 Teknologi Rekayasa Internet Sekolah Vokasi UGM Yogyakarta 2020](http://sv.ugm.ac.id/en/study-program/ipa-study-program/d4-network-technology/)
+Proyek Mandiri Lintas Disiplin 2020 | [D4 Teknologi Rekayasa Internet-Sekolah Vokasi Universitas Gadjah Mada Yogyakarta](http://sv.ugm.ac.id/en/study-program/ipa-study-program/d4-network-technology/)
