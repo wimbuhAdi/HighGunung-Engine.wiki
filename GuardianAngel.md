@@ -8,22 +8,17 @@ Module ini mengkalkulasikan **posisi aman** pendaki dari `node-telemetri` yang d
 # Index
 - [**Instalasi library**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#instalasi-libarary)
 - [**Yang Dilakukan Program**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#yang-dilakukan-program)
-- GuardianA in Action
+- [**GuardianA in Action**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#guardianangel-in-action)
 
 # Instalasi Libarary
 library-library ini diuji pada **python 3**
-### Shapely
-```
-pip install Shapely
-```
-### GeoPY
-```
-pip install geopy
-```
-### Mosquitto-MQTT
-```
-pip install paho-mqtt
-```
+* **Shapely**
+  - `pip install Shapely`
+* **GeoPY**
+  - `pip install geopy`
+* **Mosquitto-MQTT**
+  - `pip install paho-mqtt`
+
 # Yang Dilakukan Program
 Ingest data point dari module GuardainAngel bersumber dari `SDK thethingsnetwork` pada program `Node-Red` yang dikirimkan via protokol `MQTT`. menggunakan data ini module guardian angel mengkalkulasikan posisi pendaki relatif terhadap safeHeaven. Bila terdeteksi pendaki berada di luar zona aman maka GuardianAngel mengirimkan _Distress-Message_ ke `WhatsappServer`
 
@@ -46,4 +41,4 @@ Pada bagian ini diguanakan fungsion untuk mengenerate url navikasi ke lokasi pen
 ![Distrss-message](https://github.com/wimbuhAdi/HighGunung-Engine/blob/master/images/Distrss-message.jpg)
 
 # GuardianAngel in Action
-[![Alt text](https://img.youtube.com/vi/ANxBeZDQfOo/0.jpg)](https://www.youtube.com/watch?v=ANxBeZDQfOo)
+> [![Alt text](https://img.youtube.com/vi/ANxBeZDQfOo/0.jpg)](https://www.youtube.com/watch?v=ANxBeZDQfOo)
