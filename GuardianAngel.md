@@ -1,3 +1,6 @@
+# Tentang
+me-return allert dengan memeriksa node's geo-location according to seted geolocation parameter berbentuk polygon. Terhubung dengan `WhatsappServer` via socket communication untuk membroadcast distress-message ke semua petugas
+
 ## Bahasa Pemrogaman
 `python3` 
 
@@ -6,8 +9,6 @@
 [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
 
 
-## Guardian Angel
-me-return allert dengan memeriksa node's geo-location according to seted geolocation parameter berbentuk polygon. Terhubung dengan `WhatsappServer` via socket communication untuk membroadcast distress-message ke semua petugas
 ```
 guardianAngel.py 
 ```
