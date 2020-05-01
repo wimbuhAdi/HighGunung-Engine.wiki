@@ -1,7 +1,8 @@
-- [GuardianAngel](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel)
+- [**GuardianAngel**](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel)
   - [Dependensi dan Library ](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel#bahasa-pemrogaman-dan-dependensi)
+    - [Instalasi Dependensi](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel/_edit#instalasi-libarary)
   - [Safe Heaven](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel#safeheaven)
   - [Distrss-Message](https://github.com/wimbuhAdi/HighGunung-Engine/wiki/GuardianAngel#pembuatan-distrss-message)
-- WhatsappServer
-- Node-Red
-- Protokol MQTT
+- **WhatsappServer**
+- **Node-Red**
+- **Protokol MQTT**
