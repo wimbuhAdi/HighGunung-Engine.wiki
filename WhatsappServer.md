@@ -5,7 +5,7 @@ Module ini **mengendalikan web browser** menggunakan library Selenium, mengakses
 [`mosquitto-MQTT`](https://mosquitto.org/blog/2013/12/paho-mqtt-python-client/)
 [`Selenium`](https://selenium-python.readthedocs.io/)
 
-## Lihat WhatsappServer Berfungsi
+## Lihat WhatsappServer Beroprasi
 > [![Alt text](https://img.youtube.com/vi/T5johtW3cVk/0.jpg)](https://www.youtube.com/watch?v=T5johtW3cVk)
 
 ## Instalasi Libarary
