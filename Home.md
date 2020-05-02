@@ -5,6 +5,9 @@ Welcome to **HighGunung** Wiki! - Proyek sistem informasi IoT Monitoring Situs P
 ## Goal
 Tujuan dari proyek ini adalah untuk mencapai **situs pendakian yang aman**, yang didapatkan dengan integrasi teknologi terbaru untuk memantau kondisi setiap pendaki di dalam situs pendakian menggunakan teknologi berbasis `IoT` dan sistem yang ter`otomasi`
 
+## Pengujian Jangkauan Konektivitas Node-Lora dan Gateway
+[![Alt text](https://img.youtube.com/vi/xixHZcMkAUA/0.jpg)](https://www.youtube.com/watch?v=xixHZcMkAUA)
+
 ## Distress-Message Broadcasting in Action
 [![Alt text](https://img.youtube.com/vi/sA308gRTwHI/0.jpg)](https://www.youtube.com/watch?v=sA308gRTwHI)
 
